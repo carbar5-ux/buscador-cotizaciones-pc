@@ -46,7 +46,7 @@ jobs:
           & $iscc "/DVersion=$version" instalador\buscador.iss
           if ($LASTEXITCODE) { throw "Inno Setup falló" }
           Get-ChildItem instalador\salida
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Instalar-Buscador-Cotizaciones
           path: instalador/salida/*.exe
